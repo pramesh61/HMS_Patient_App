@@ -1,0 +1,13 @@
+- [ ] Update Models in `lib/domain/models.dart` (Add detailed fields for financial tracking & profile)
+- [ ] Update `HospitalController` in `lib/domain/hospital_controller.dart`
+    - [ ] Inject ~23 Departments & Doctors
+    - [ ] Add functional logic for profile updates and financial calculations
+    - [ ] Add rich health blog data with clinical imagery
+- [ ] Create New Screens:
+    - [ ] `lib/screens/edit_profile_page.dart`
+    - [ ] `lib/screens/booking_form_page.dart`
+- [ ] Update Dashboard UIs:
+    - [ ] `lib/screens/home_dashboard.dart` (New clinical imagery & drill-downs)
+    - [ ] `lib/screens/appointment_dashboard.dart` (Financial summary & QR codes)
+    - [ ] `lib/screens/more_dashboard.dart` (Profile edit link & directory)
+- [ ] Final codebase cleanup (Remove all `//` comments)
